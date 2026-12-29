@@ -22,12 +22,10 @@ Not verified. There is no requirements file.
 python telegramBotExcel.py
 ```
 
+The bot deletes every non-`.py` file in its working directory after building a report, including `TOKEN`, so run it from a dedicated folder and recreate the file before restarting.
+
 Commands in the chat: `/start`, `/aiuto` (help), `/status`, `/analizza` (build the report), `/mario` (a joke). Send the `.xlsx` files as documents first.
 
 ## Layout
 
 Everything is in `telegramBotExcel.py`.
-
-## License
-
-MIT, see [LICENSE](LICENSE).
